@@ -1,0 +1,156 @@
+/* Estilo geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container padrão */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Cabeçalho */
+.header {
+    background: linear-gradient(135deg, #ffcc00, #ff9900);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+}
+
+.header h1 span {
+    color: #000;
+}
+
+.header p {
+    margin: 10px 0 20px;
+    font-size: 1.1rem;
+}
+
+.header button {
+    padding: 10px 20px;
+    background: #000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.header button:hover {
+    background: #333;
+}
+
+/* Seção de adicionar tarefas */
+.task-section {
+    padding: 40px 20px;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.task-input {
+    margin-top: 20px;
+}
+
+.task-input input {
+    padding: 10px;
+    width: 60%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.task-input button {
+    padding: 10px 20px;
+    background: #ff9900;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.task-input button:hover {
+    background: #cc7a00;
+}
+
+/* Lista de tarefas */
+.task-list-section {
+    padding: 40px 20px;
+}
+
+.task-list {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.task-list li {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.task-list li:hover {
+    background: #f0f0f0;
+}
+
+.botoes button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.botoes .editar {
+    background: #4caf50;
+    color: white;
+}
+
+.botoes .excluir {
+    background: #f44336;
+    color: white;
+}
+
+.botoes button:hover {
+    opacity: 0.8;
+}
+
+/* Rodapé */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-info div {
+    margin: 10px;
+}
+
+.copy {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+

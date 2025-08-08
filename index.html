@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+            <h1><span>Lista</span> de tarefas</h1>
+            <p>Organize suas tarefas com estilo e eficiência</p>
+            <button onclick="scrollToTasks()">Ver Tarefas</button>
+        </div>
+    </header>
+
+    <!-- Seção de adicionar tarefas -->
+    <section id="task-section" class="task-section">
+        <div class="container">
+            <h2>Adicione uma nova tarefa</h2>
+            <div class="task-input">
+                <input type="text" id="novaTarefa" placeholder="Digite uma nova tarefa">
+                <button onclick="adicionarTarefa()">Adicionar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lista de tarefas -->
+    <section class="task-list-section">
+        <div class="container">
+            <h2>Suas Tarefas</h2>
+            <ul id="listaTarefas" class="task-list"></ul>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container footer-info">
+            <div>
+                <h3>Projetos Concluídos</h3>
+                <p>10</p>
+            </div>
+            <div>
+                <h3>Clientes Satisfeitos</h3>
+                <p>30</p>
+            </div>
+            <div>
+                <h3>Prêmios</h3>
+                <p>5</p>
+            </div>
+            <div>
+                <h3>Tarefas Criadas</h3>
+                <p id="contadorTarefas">0</p>
+            </div>
+        </div>
+        <p class="copy">© 2025 Creative Task Manager</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
